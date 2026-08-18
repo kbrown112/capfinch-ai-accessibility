@@ -1,0 +1,53 @@
+product_id,name,category,units_sold,revenue,stockout_months,total_months,stockout_rate,sales_rank
+DCR-003,Woven Throw Blanket,Decor & Gifts,718,25130.0,34,130,0.262,1
+JRN-005,Daily Planner,Journals & Planners,689,13780.0,40,130,0.308,2
+JRN-006,Travel Journal,Journals & Planners,685,11302.5,37,130,0.285,3
+DCR-001,Scented Soy Candle,Decor & Gifts,674,12132.0,34,130,0.262,4
+STN-003,Washi Tape Collection,Stationery,671,4361.5,34,130,0.262,5
+PRC-004,Beeswax Candle,Personal Care,671,9394.0,34,130,0.262,5
+DCR-007,Macrame Plant Hanger,Decor & Gifts,659,19770.0,43,130,0.331,7
+PRC-006,Coconut Oil Moisturizer,Personal Care,646,7106.0,39,130,0.3,8
+JRN-002,Weekly Planner,Journals & Planners,640,11840.0,40,130,0.308,9
+PRC-005,Eucalyptus Bath Salts,Personal Care,632,5372.0,37,130,0.285,10
+DCR-002,Ceramic Vase,Decor & Gifts,631,17668.0,43,130,0.331,11
+STN-002,Kraft Notebooks (3-pack),Stationery,630,5040.0,35,130,0.269,12
+COF-003,Cold Brew Concentrate,Local Coffee,620,7440.0,37,130,0.285,13
+PRC-001,Lavender Lip Balm,Personal Care,619,2785.5,37,130,0.285,14
+JRN-001,Leather Bound Journal,Journals & Planners,617,13574.0,38,130,0.292,15
+STN-004,Fountain Pen Ink,Stationery,617,3393.5,42,130,0.323,15
+DCR-006,Linen Tea Towel Set,Decor & Gifts,612,9180.0,36,130,0.277,17
+STN-006,Calligraphy Pen Set,Stationery,605,5142.5,47,130,0.362,18
+PNT-002,Wildflower Honey,Pantry Basics,601,4357.25,39,130,0.3,19
+DCR-005,Decorative Tray,Decor & Gifts,598,13156.0,42,130,0.323,20
+PRC-002,Shea Butter Hand Cream,Personal Care,597,5820.75,42,130,0.323,21
+COF-005,Decaf Blend,Local Coffee,595,7437.5,52,130,0.4,22
+SEA-003,Curated Gift Box,Seasonal Finds,593,29650.0,36,130,0.277,23
+SEA-002,Seasonal Candle Collection,Seasonal Finds,590,22420.0,41,130,0.315,24
+STN-001,Greeting Card Set,Stationery,588,4410.0,40,130,0.308,25
+PRC-003,Rose Body Lotion,Personal Care,587,7044.0,41,130,0.315,26
+JRN-004,Dot Grid Notebook,Journals & Planners,583,8162.0,48,130,0.369,27
+JRN-003,Gratitude Journal,Journals & Planners,578,8670.0,43,130,0.331,28
+PNT-006,Balsamic Vinegar,Pantry Basics,575,4312.5,31,130,0.238,29
+DCR-004,Framed Art Print,Decor & Gifts,573,14325.0,38,130,0.292,30
+SNK-005,Dried Mango Slices,Snacks & Treats,573,2005.5,40,130,0.308,30
+STN-005,Postcards (10-pack),Stationery,569,5121.0,42,130,0.323,32
+PNT-003,Artisan Pasta,Pantry Basics,564,3384.0,45,130,0.346,33
+PNT-001,Organic Olive Oil,Pantry Basics,563,4785.5,41,130,0.315,34
+SEA-004,Seasonal Wreath,Seasonal Finds,562,19670.0,38,130,0.292,35
+PRC-007,Herbal Face Mist,Personal Care,553,7465.5,43,130,0.331,36
+SNK-003,Honey Roasted Almonds,Snacks & Treats,545,2316.25,43,130,0.331,37
+COF-004,Espresso Roast,Local Coffee,542,7046.0,45,129,0.349,38
+SEA-005,Limited Edition Print,Seasonal Finds,537,15036.0,40,130,0.308,39
+SNK-002,Trail Mix Pouch,Snacks & Treats,533,1998.75,42,130,0.323,40
+SEA-006,Festive Table Runner,Seasonal Finds,531,11682.0,44,130,0.338,41
+SNK-001,Artisan Chocolate Bar,Snacks & Treats,530,2385.0,36,130,0.277,42
+PNT-004,Spice Blend Set,Pantry Basics,529,4628.75,39,130,0.3,43
+PNT-005,Maple Syrup,Pantry Basics,518,4662.0,51,129,0.395,44
+SNK-006,Granola Bites,Snacks & Treats,517,1421.75,35,130,0.269,45
+PNT-007,Herbal Tea Sampler,Pantry Basics,516,3354.0,41,130,0.315,46
+SEA-001,Holiday Gift Bundle,Seasonal Finds,515,23175.0,40,130,0.308,47
+COF-006,Seasonal Roast,Local Coffee,511,5876.5,44,130,0.338,48
+SNK-004,Sea Salt Caramels,Snacks & Treats,504,2520.0,41,130,0.315,49
+COF-001,House Blend Whole Bean,Local Coffee,504,6804.0,40,129,0.31,49
+SNK-007,Dark Chocolate Pretzels,Snacks & Treats,504,2016.0,41,130,0.315,49
+COF-002,Single Origin Ethiopian,Local Coffee,499,6986.0,43,130,0.331,52

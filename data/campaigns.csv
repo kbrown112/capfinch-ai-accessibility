@@ -1,0 +1,601 @@
+campaign_id,campaign_name,target_age_demographic,promotion_code,subject_line,email_text,click_through_rate,open_rate,customers_reached,start_date,end_date,conversion_rate,revenue_generated
+CAMP-001,Grand Opening Sale,18-27,GRAND50,We're open! Celebrate with 50% off everything!,"Hi {{first_name}},
+
+We're open! Celebrate with 50% off everything!
+
+Use code GRAND50 at checkout for 50% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.119,0.342,318,2015-03-07,2015-03-11,0.081,1208.06
+CAMP-007,Easter Weekend Sale,44-59,EASTER1515,Hop into savings this Easter weekend,"Hi {{first_name}},
+
+Hop into savings this Easter weekend
+
+Use code EASTER1515 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.109,0.489,633,2015-04-16,2015-04-19,0.026,828.3
+CAMP-006,Mother's Day Special,44-59,MOM1015,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM1015 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.04,0.21,373,2015-05-06,2015-05-10,0.021,267.35
+CAMP-002,Memorial Day Sale,36-43,MEMORIAL1015,Memorial Day Sale - 10% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 10% off sitewide!
+
+Use code MEMORIAL1015 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.078,0.362,493,2015-05-18,2015-05-27,0.035,689.74
+CAMP-003,July 4th Sale,36-43,JULY4TH1515,Celebrate Independence Day with 15% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 15% off!
+
+Use code JULY4TH1515 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.194,0.375,382,2015-06-26,2015-07-07,0.049,680.97
+CAMP-004,Black Friday Sale,All Ages,BLKFRI2015,"Black Friday Blowout - 20% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 20% off everything, today only!
+
+Use code BLKFRI2015 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.071,0.266,354,2015-11-27,2015-11-27,0.047,594.98
+CAMP-005,Holiday Sale,18-27,HOLIDAY2515,Holiday Sale - 25% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 25% off to finish your gift list!
+
+Use code HOLIDAY2515 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.038,0.428,273,2015-12-12,2015-12-23,0.022,235.77
+CAMP-012,Customer Appreciation Day,60+,THANKS1516,Thank you! Enjoy a special discount,"Hi {{first_name}},
+
+Thank you! Enjoy a special discount
+
+Use code THANKS1516 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.17,0.31,510,2016-03-01,2016-03-03,0.103,2729.35
+CAMP-013,Mother's Day Special,All Ages,MOM1516,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM1516 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.124,0.307,409,2016-05-13,2016-05-17,0.021,170.71
+CAMP-008,Memorial Day Sale,36-43,MEMORIAL2516,Memorial Day Sale - 25% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 25% off sitewide!
+
+Use code MEMORIAL2516 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.161,0.363,383,2016-05-18,2016-05-27,0.039,908.5
+CAMP-009,July 4th Sale,44-59,JULY4TH2516,Celebrate Independence Day with 25% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 25% off!
+
+Use code JULY4TH2516 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.152,0.363,548,2016-06-26,2016-07-07,0.075,2226.81
+CAMP-014,Labor Day Sale,44-59,LABOR2516,End-of-summer savings event,"Hi {{first_name}},
+
+End-of-summer savings event
+
+Use code LABOR2516 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.133,0.266,466,2016-09-10,2016-09-13,0.032,908.37
+CAMP-010,Black Friday Sale,18-27,BLKFRI2516,"Black Friday Blowout - 25% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 25% off everything, today only!
+
+Use code BLKFRI2516 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.113,0.421,560,2016-11-25,2016-11-25,0.044,1480.41
+CAMP-011,Holiday Sale,All Ages,HOLIDAY1516,Holiday Sale - 15% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 15% off to finish your gift list!
+
+Use code HOLIDAY1516 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.104,0.226,244,2016-12-12,2016-12-23,0.051,636.72
+CAMP-020,Valentine's Day Sale,28-35,VDAY1517,Share the love with gifts they'll adore,"Hi {{first_name}},
+
+Share the love with gifts they'll adore
+
+Use code VDAY1517 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.118,0.323,386,2017-02-15,2017-02-19,0.067,1106.11
+CAMP-019,Easter Weekend Sale,36-43,EASTER2517,Hop into savings this Easter weekend,"Hi {{first_name}},
+
+Hop into savings this Easter weekend
+
+Use code EASTER2517 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.182,0.5,372,2017-04-08,2017-04-11,0.077,859.72
+CAMP-015,Memorial Day Sale,All Ages,MEMORIAL1517,Memorial Day Sale - 15% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 15% off sitewide!
+
+Use code MEMORIAL1517 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.161,0.34,376,2017-05-18,2017-05-27,0.084,2020.24
+CAMP-016,July 4th Sale,28-35,JULY4TH1017,Celebrate Independence Day with 10% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 10% off!
+
+Use code JULY4TH1017 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.055,0.233,462,2017-06-26,2017-07-07,0.025,413.38
+CAMP-017,Black Friday Sale,All Ages,BLKFRI3017,"Black Friday Blowout - 30% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 30% off everything, today only!
+
+Use code BLKFRI3017 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.224,0.436,671,2017-11-24,2017-11-24,0.029,694.63
+CAMP-018,Holiday Sale,60+,HOLIDAY3017,Holiday Sale - 30% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 30% off to finish your gift list!
+
+Use code HOLIDAY3017 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.109,0.278,525,2017-12-12,2017-12-23,0.027,311.8
+CAMP-026,Mother's Day Special,18-27,MOM1018,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM1018 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.146,0.465,440,2018-05-14,2018-05-18,0.055,1356.36
+CAMP-021,Memorial Day Sale,44-59,MEMORIAL3018,Memorial Day Sale - 30% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 30% off sitewide!
+
+Use code MEMORIAL3018 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.071,0.287,476,2018-05-18,2018-05-27,0.032,966.59
+CAMP-022,July 4th Sale,60+,JULY4TH2018,Celebrate Independence Day with 20% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 20% off!
+
+Use code JULY4TH2018 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.032,0.212,399,2018-06-26,2018-07-07,0.012,290.43
+CAMP-025,Stationery Week,28-35,STATIONERY1018,"Stock up on cards, notebooks, and more","Hi {{first_name}},
+
+Stock up on cards, notebooks, and more
+
+Use code STATIONERY1018 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.18,0.394,421,2018-08-16,2018-08-22,0.04,1089.03
+CAMP-023,Black Friday Sale,All Ages,BLKFRI1018,"Black Friday Blowout - 10% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 10% off everything, today only!
+
+Use code BLKFRI1018 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.169,0.362,461,2018-11-23,2018-11-23,0.099,845.95
+CAMP-024,Holiday Sale,18-27,HOLIDAY2018,Holiday Sale - 20% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 20% off to finish your gift list!
+
+Use code HOLIDAY2018 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.125,0.462,428,2018-12-12,2018-12-23,0.077,1884.89
+CAMP-032,Winter Clearance,60+,WINTER1519,"New year, new deals - save on winter favorites!","Hi {{first_name}},
+
+New year, new deals - save on winter favorites!
+
+Use code WINTER1519 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.096,0.238,668,2019-01-08,2019-01-12,0.03,991.49
+CAMP-031,Spring Fling Sale,36-43,SPRING1019,Fresh picks for the new season,"Hi {{first_name}},
+
+Fresh picks for the new season
+
+Use code SPRING1019 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.076,0.216,552,2019-03-05,2019-03-11,0.041,1210.11
+CAMP-033,Easter Weekend Sale,All Ages,EASTER1519,Hop into savings this Easter weekend,"Hi {{first_name}},
+
+Hop into savings this Easter weekend
+
+Use code EASTER1519 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.123,0.443,343,2019-04-17,2019-04-20,0.053,788.53
+CAMP-027,Memorial Day Sale,36-43,MEMORIAL2019,Memorial Day Sale - 20% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 20% off sitewide!
+
+Use code MEMORIAL2019 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.03,0.301,703,2019-05-18,2019-05-27,0.018,295.85
+CAMP-028,July 4th Sale,36-43,JULY4TH3019,Celebrate Independence Day with 30% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 30% off!
+
+Use code JULY4TH3019 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.163,0.482,531,2019-06-26,2019-07-07,0.09,2998.81
+CAMP-029,Black Friday Sale,28-35,BLKFRI1519,"Black Friday Blowout - 15% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 15% off everything, today only!
+
+Use code BLKFRI1519 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.128,0.31,414,2019-11-29,2019-11-29,0.044,432.86
+CAMP-030,Holiday Sale,60+,HOLIDAY1019,Holiday Sale - 10% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 10% off to finish your gift list!
+
+Use code HOLIDAY1019 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.114,0.234,575,2019-12-12,2019-12-23,0.034,648.58
+CAMP-034,5-Year Anniversary Sale,18-27,ANNIV5,Celebrating 5 years! Enjoy 10% off everything!,"Hi {{first_name}},
+
+Celebrating 5 years! Enjoy 10% off everything!
+
+Use code ANNIV5 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.102,0.44,488,2020-03-02,2020-03-06,0.062,764.5
+CAMP-040,Flash Sale,36-43,FLASH2020,24 hours only - don't miss out!,"Hi {{first_name}},
+
+24 hours only - don't miss out!
+
+Use code FLASH2020 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.14,0.379,501,2020-04-20,2020-04-20,0.058,1088.54
+CAMP-035,Memorial Day Sale,44-59,MEMORIAL1020,Memorial Day Sale - 10% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 10% off sitewide!
+
+Use code MEMORIAL1020 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.172,0.41,682,2020-05-18,2020-05-27,0.039,1239.68
+CAMP-036,July 4th Sale,28-35,JULY4TH1520,Celebrate Independence Day with 15% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 15% off!
+
+Use code JULY4TH1520 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.035,0.248,537,2020-06-26,2020-07-07,0.021,420.32
+CAMP-039,Labor Day Sale,60+,LABOR1520,End-of-summer savings event,"Hi {{first_name}},
+
+End-of-summer savings event
+
+Use code LABOR1520 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.036,0.433,421,2020-09-21,2020-09-24,0.019,510.14
+CAMP-037,Black Friday Sale,18-27,BLKFRI2020,"Black Friday Blowout - 20% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 20% off everything, today only!
+
+Use code BLKFRI2020 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.11,0.257,527,2020-11-27,2020-11-27,0.048,825.16
+CAMP-038,Holiday Sale,44-59,HOLIDAY2520,Holiday Sale - 25% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 25% off to finish your gift list!
+
+Use code HOLIDAY2520 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.05,0.225,417,2020-12-12,2020-12-23,0.017,296.39
+CAMP-045,Stationery Week,36-43,STATIONERY2521,"Stock up on cards, notebooks, and more","Hi {{first_name}},
+
+Stock up on cards, notebooks, and more
+
+Use code STATIONERY2521 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.101,0.443,735,2021-03-16,2021-03-22,0.039,1840.66
+CAMP-047,Mother's Day Special,60+,MOM2521,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM2521 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.065,0.488,716,2021-05-06,2021-05-10,0.043,600.2
+CAMP-041,Memorial Day Sale,All Ages,MEMORIAL2521,Memorial Day Sale - 25% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 25% off sitewide!
+
+Use code MEMORIAL2521 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.048,0.306,630,2021-05-18,2021-05-27,0.032,518.74
+CAMP-042,July 4th Sale,36-43,JULY4TH2521,Celebrate Independence Day with 25% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 25% off!
+
+Use code JULY4TH2521 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.126,0.23,642,2021-06-26,2021-07-07,0.01,369.31
+CAMP-046,Labor Day Sale,36-43,LABOR2021,End-of-summer savings event,"Hi {{first_name}},
+
+End-of-summer savings event
+
+Use code LABOR2021 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.091,0.209,535,2021-09-20,2021-09-23,0.064,1928.51
+CAMP-043,Black Friday Sale,All Ages,BLKFRI2521,"Black Friday Blowout - 25% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 25% off everything, today only!
+
+Use code BLKFRI2521 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.207,0.487,580,2021-11-26,2021-11-26,0.115,3125.83
+CAMP-044,Holiday Sale,60+,HOLIDAY1521,Holiday Sale - 15% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 15% off to finish your gift list!
+
+Use code HOLIDAY1521 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.126,0.412,359,2021-12-12,2021-12-23,0.034,754.4
+CAMP-052,Easter Weekend Sale,28-35,EASTER1522,Hop into savings this Easter weekend,"Hi {{first_name}},
+
+Hop into savings this Easter weekend
+
+Use code EASTER1522 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.164,0.421,656,2022-04-21,2022-04-24,0.07,2134.41
+CAMP-053,Mother's Day Special,44-59,MOM1522,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM1522 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.053,0.439,385,2022-05-12,2022-05-16,0.013,99.31
+CAMP-048,Memorial Day Sale,36-43,MEMORIAL1522,Memorial Day Sale - 15% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 15% off sitewide!
+
+Use code MEMORIAL1522 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.19,0.397,549,2022-05-18,2022-05-27,0.115,3123.63
+CAMP-049,July 4th Sale,18-27,JULY4TH1022,Celebrate Independence Day with 10% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 10% off!
+
+Use code JULY4TH1022 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.139,0.389,434,2022-06-26,2022-07-07,0.023,637.38
+CAMP-054,Fall Refresh Sale,All Ages,FALL2522,Cozy up with autumn favorites,"Hi {{first_name}},
+
+Cozy up with autumn favorites
+
+Use code FALL2522 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.039,0.274,706,2022-10-21,2022-10-25,0.021,412.55
+CAMP-050,Black Friday Sale,28-35,BLKFRI3022,"Black Friday Blowout - 30% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 30% off everything, today only!
+
+Use code BLKFRI3022 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.193,0.4,626,2022-11-25,2022-11-25,0.028,880.14
+CAMP-051,Holiday Sale,28-35,HOLIDAY3022,Holiday Sale - 30% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 30% off to finish your gift list!
+
+Use code HOLIDAY3022 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.11,0.249,402,2022-12-12,2022-12-23,0.051,1240.18
+CAMP-059,Stationery Week,28-35,STATIONERY2523,"Stock up on cards, notebooks, and more","Hi {{first_name}},
+
+Stock up on cards, notebooks, and more
+
+Use code STATIONERY2523 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.032,0.28,648,2023-01-19,2023-01-25,0.015,621.36
+CAMP-060,Customer Appreciation Day,18-27,THANKS1523,Thank you! Enjoy a special discount,"Hi {{first_name}},
+
+Thank you! Enjoy a special discount
+
+Use code THANKS1523 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.131,0.347,415,2023-03-09,2023-03-11,0.032,712.07
+CAMP-061,Spring Fling Sale,60+,SPRING2023,Fresh picks for the new season,"Hi {{first_name}},
+
+Fresh picks for the new season
+
+Use code SPRING2023 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.248,0.466,401,2023-03-14,2023-03-20,0.029,306.67
+CAMP-055,Memorial Day Sale,44-59,MEMORIAL3023,Memorial Day Sale - 30% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 30% off sitewide!
+
+Use code MEMORIAL3023 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.086,0.492,553,2023-05-18,2023-05-27,0.031,765.98
+CAMP-056,July 4th Sale,44-59,JULY4TH2023,Celebrate Independence Day with 20% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 20% off!
+
+Use code JULY4TH2023 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.105,0.396,438,2023-06-26,2023-07-07,0.037,636.8
+CAMP-057,Black Friday Sale,All Ages,BLKFRI1023,"Black Friday Blowout - 10% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 10% off everything, today only!
+
+Use code BLKFRI1023 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.209,0.399,325,2023-11-24,2023-11-24,0.14,2879.23
+CAMP-058,Holiday Sale,18-27,HOLIDAY2023,Holiday Sale - 20% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 20% off to finish your gift list!
+
+Use code HOLIDAY2023 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.062,0.328,643,2023-12-12,2023-12-23,0.021,549.94
+CAMP-062,Memorial Day Sale,18-27,MEMORIAL2024,Memorial Day Sale - 20% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 20% off sitewide!
+
+Use code MEMORIAL2024 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.118,0.409,449,2024-05-18,2024-05-27,0.049,1425.21
+CAMP-068,Mother's Day Special,28-35,MOM1024,Show her how much she means to you,"Hi {{first_name}},
+
+Show her how much she means to you
+
+Use code MOM1024 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.2,0.438,503,2024-05-21,2024-05-25,0.096,2704.98
+CAMP-063,July 4th Sale,44-59,JULY4TH3024,Celebrate Independence Day with 30% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 30% off!
+
+Use code JULY4TH3024 at checkout for 30% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.086,0.426,470,2024-06-26,2024-07-07,0.026,656.03
+CAMP-067,Labor Day Sale,36-43,LABOR2524,End-of-summer savings event,"Hi {{first_name}},
+
+End-of-summer savings event
+
+Use code LABOR2524 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.052,0.459,607,2024-09-07,2024-09-10,0.011,423.13
+CAMP-066,Flash Sale,28-35,FLASH1024,24 hours only - don't miss out!,"Hi {{first_name}},
+
+24 hours only - don't miss out!
+
+Use code FLASH1024 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.059,0.354,278,2024-10-19,2024-10-19,0.028,417.02
+CAMP-064,Black Friday Sale,44-59,BLKFRI1524,"Black Friday Blowout - 15% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 15% off everything, today only!
+
+Use code BLKFRI1524 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.127,0.297,739,2024-11-29,2024-11-29,0.047,1404.54
+CAMP-065,Holiday Sale,44-59,HOLIDAY1024,Holiday Sale - 10% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 10% off to finish your gift list!
+
+Use code HOLIDAY1024 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.1,0.299,466,2024-12-12,2024-12-23,0.021,576.97
+CAMP-069,10-Year Anniversary Sale,44-59,ANNIV10,Celebrating 10 years! Enjoy 10% off everything!,"Hi {{first_name}},
+
+Celebrating 10 years! Enjoy 10% off everything!
+
+Use code ANNIV10 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.074,0.302,406,2025-03-02,2025-03-06,0.025,321.42
+CAMP-075,Flash Sale,36-43,FLASH2525,24 hours only - don't miss out!,"Hi {{first_name}},
+
+24 hours only - don't miss out!
+
+Use code FLASH2525 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.052,0.182,748,2025-04-07,2025-04-07,0.033,707.13
+CAMP-070,Memorial Day Sale,60+,MEMORIAL1025,Memorial Day Sale - 10% off sitewide!,"Hi {{first_name}},
+
+Memorial Day Sale - 10% off sitewide!
+
+Use code MEMORIAL1025 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.089,0.415,641,2025-05-18,2025-05-27,0.052,2110.64
+CAMP-071,July 4th Sale,28-35,JULY4TH1525,Celebrate Independence Day with 15% off!,"Hi {{first_name}},
+
+Celebrate Independence Day with 15% off!
+
+Use code JULY4TH1525 at checkout for 15% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.052,0.244,696,2025-06-26,2025-07-07,0.01,160.35
+CAMP-074,Back to School Sale,36-43,BTS1025,Stock up on stationery and planners,"Hi {{first_name}},
+
+Stock up on stationery and planners
+
+Use code BTS1025 at checkout for 10% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.157,0.345,570,2025-08-05,2025-08-11,0.032,656.75
+CAMP-072,Black Friday Sale,All Ages,BLKFRI2025,"Black Friday Blowout - 20% off everything, today only!","Hi {{first_name}},
+
+Black Friday Blowout - 20% off everything, today only!
+
+Use code BLKFRI2025 at checkout for 20% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.113,0.281,414,2025-11-28,2025-11-28,0.064,1279.15
+CAMP-073,Holiday Sale,All Ages,HOLIDAY2525,Holiday Sale - 25% off to finish your gift list!,"Hi {{first_name}},
+
+Holiday Sale - 25% off to finish your gift list!
+
+Use code HOLIDAY2525 at checkout for 25% off. Shop now at our store or online!
+
+Best,
+The CapFinch Boutique Team",0.175,0.388,502,2025-12-12,2025-12-23,0.078,2303.94

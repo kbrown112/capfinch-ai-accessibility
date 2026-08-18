@@ -1,0 +1,453 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.23.4",
+    "script_metadata_hash": "cd3e0353a8ada2d2c20a35bef571330d"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "882cdb40bd66f9597df632eb5f3f7904",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "460c26c213c329617fd66708623781af",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "8c50eccf6564b6ff9083169afe6b2b86",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "54c296345beda044119d48a0bed6323b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "6d45de04323fca9278026ee6781634ee",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "d5ec4f0cddf6dab6be3e232995680439",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "27a6fbf0168531a6b076214e4d20ab17",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "8f31e9b2d49eb7aec926929fab51572c",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "95d9ecbef49045fd0e3926f3dc9ae0f7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "058d36c22ad9b46bc6ce91e80693ad82",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "867f2820c1afa470514e0a6fe7ba4d3f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"data-generation-configuration\">Data Generation Configuration</h2>\n<span class=\"paragraph\">Use the controls below to set how much synthetic data to generate.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "9e7aa76d7a753f5de5c1de55cda9eb9d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "d61e3b1408d4e48e01513f1750d68ed6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "7ae1aa6b9b2ed7f81b9bf3a468d1808f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "318c69732c79a5682aeaf9c4d6a6fe40",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"generated-data-preview\">Generated Data Preview</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "b3243bebad2908ac8414a9c955a8eea1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"customers\">Customers</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "cf0c75eb41d27cac938f599b9e64d3e9",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "555206c17ff640438ef258f96a3edcf0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"transaction-headers-new-pos-2017-04-01-onward\">Transaction Headers (New POS \u2014 2017-04-01 onward)</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "cb40a8590c5e344981a102c08fc8fc2a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "58bade7355490f55287b110e7c28a5fb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"transaction-details-new-pos-2017-04-01-onward\">Transaction Details (New POS \u2014 2017-04-01 onward)</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "81a56e7c9dc699d58072b589b97c6fc8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "b35bfe127c1815d5d949d60e3fd72179",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"legacy-transactions-old-pos-before-2017-04-01\">Legacy Transactions (Old POS \u2014 before 2017-04-01)</h3>\n<span class=\"paragraph\">This flat table combines transaction header and line-item detail into a single row\nper item purchased. It represents data from the original POS system before the store\nadopted the new system on April 1, 2017.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "8cffd95c25e96407f7f1bcf0c70b9810",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "d1472e2664b4fe2702aa93c8d536cd83",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"inventory\">Inventory</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "3bbf8229ee5e19bba3a3e3e740b303f5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "6195553db9f229f160b007999c36f888",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"product-descriptions-scd-type-2\">Product Descriptions (SCD Type 2)</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "c152c9e898e7209c38792632428f07f1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "3009855178650726d2ebb350838c4a69",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"product-prices-scd-type-2\">Product Prices (SCD Type 2)</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "08482e162ae3c909b07d09105a99cfb2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "bcc6dfd20788122c8a9385502c29798f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"product-price-history-scd-type-2-visualization\">Product Price History (SCD Type 2 Visualization)</h3>\n<span class=\"paragraph\">These charts demonstrate how the <strong>Slowly Changing Dimension Type 2</strong> pattern captures\nprice evolution over time. Each product has multiple price records with\n<code>effective_date</code> / <code>expiration_date</code> windows \u2014 only one record per product is <code>is_current = True</code>.</span>\n<span class=\"paragraph\">Each category has its own chart showing how retail prices change over time,\nmaking the discrete price transitions visible.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "3b0cb82e4a08ef6d00b047c8ae52c8c1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "a5e998b6a0197aa0ff5a98e1716d7873",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"product-sale-frequency-weights-by-year\">Product Sale Frequency Weights by Year</h3>\n<span class=\"paragraph\">This visualization shows how the relative sale frequency of each product category\nshifts across the store's history. The weights determine how likely a product from\neach category is to appear in a transaction for a given year.</span>\n<ul>\n<li><strong>2015-2019</strong>: Personal Care, Stationery, Journals, and Decor dominated (core boutique appeal)</li>\n<li><strong>2020</strong>: A transition year \u2014 coffee rising, lifestyle categories dipping</li>\n<li><strong>2021-2025</strong>: Coffee became the top seller; Snacks/Pantry/Seasonal grew moderately</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "d04cb4d3d72eb13e1e9d33e9f8cf0fa5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "816a5ce220d45820aebbf90c5cd17d94",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "167c9ef8676713e60376e83688917f94",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"email-campaigns\">Email Campaigns</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "96f0e6deeeb4b33fd919b11549f387ce",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "b01a8b884dcd4ecb8c3425d55993a83e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"transaction-time-distribution\">Transaction Time Distribution</h2>\n<span class=\"paragraph\">These bar charts show when transactions occur throughout the day, split by\nweekday vs. weekend. The distributions are generated using a Gaussian mixture model\n(scikit-learn) with jitter to produce realistic shopping patterns.</span>\n<ul>\n<li><strong>Weekdays</strong>: Peaks at lunch (11am-12pm) and after work (5-7pm)</li>\n<li><strong>Weekends</strong>: Primary peak mid-morning to early afternoon (10am-2pm), secondary spike 3-6pm</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "9f792bf36955b840dd6fbd4cb5232fc5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "7a4a653e3117779364622319c8517e6a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "a18d27ae0033fb0196c4351dd61e4b18",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"transaction-volume-over-time\">Transaction Volume Over Time</h2>\n<span class=\"paragraph\">These charts show how transaction volume is distributed across months and years.\nThe data uses a Gaussian Mixture Model (scikit-learn) to produce realistic seasonal\nretail patterns:</span>\n<ul>\n<li><strong>Jan/Feb</strong>: Post-holiday lull, lowest volume</li>\n<li><strong>Mar/Apr</strong>: Spring pickup as weather improves</li>\n<li><strong>May-Aug</strong>: Peak summer season, highest in late July/early August</li>\n<li><strong>Sep</strong>: Slight back-to-routine slump</li>\n<li><strong>Oct-Dec</strong>: Holiday spending surge</li>\n</ul>\n<span class=\"paragraph\">Years 2020-2021 reflect significantly lower volume (pandemic impact), while 2022-2025\nshow full recovery with consistent seasonal patterns.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": "9d00da2331470ffa77991ca79485128d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": "ba758d78639ba6ee4d8c0b1455d83a2f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "cac5e6e839fb69cd1827786cecf414ed",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "fwwy",
+      "code_hash": "fc1c35915efd38ad4c86d38b626be8db",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"promotion-impact-on-transactions-revenue\">Promotion Impact on Transactions &amp; Revenue</h2>\n<span class=\"paragraph\">This chart shows weekly transaction volume and revenue over the full dataset timeline,\nwith vertical lines marking the start of each email campaign/promotion. This allows\nvisual inspection of whether promotions correlate with spikes in activity.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LJZf",
+      "code_hash": "2318efbd58a0cda122ab8f89b629d1fd",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "urSm",
+      "code_hash": "d370610fe690a90c807fe2edcd2ff4e1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><!-- ## Inventory vs. Transactions Consistency Check\n\nThis visualization reconstructs what inventory levels *should* be over time based on\ntransaction line items. For each product, it assumes an initial stock equal to\n`current_quantity + total_units_sold` (i.e., what stock must have existed to support\nall recorded sales while ending at the current snapshot). It then decrements by each\nsale chronologically.\n\n**What to look for:**\n\n- If the reconstructed ending inventory matches `current_quantity`, the data is consistent.\n\n- If a product's reconstructed inventory goes negative, more units were sold than could\n  have existed \u2014 indicating transactions and inventory are not linked.\n\n- The red dashed line shows the static `current_quantity` from the inventory table for comparison. --></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jxvo",
+      "code_hash": "49bff776baa1e341236c2b2d94a6857e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "mWxS",
+      "code_hash": "fdbe23b96013c3cabd17f64b1401af50",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "CcZR",
+      "code_hash": "574128a4afc3ea5d47e92d1a4d39406e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"summary-statistics\">Summary Statistics</h2>\n<span class=\"paragraph\">Quick overview of the generated dataset for validation.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YWSi",
+      "code_hash": "c38227f7feeedc43a8a55456568b94f3",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "zlud",
+      "code_hash": "8a2f044660116d87ddf98ccd006cce79",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"export-data\">Export Data</h2>\n<span class=\"paragraph\">Use the functions below to export generated data to CSV or Parquet for use in dashboards.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "tZnO",
+      "code_hash": "07d11b35514e8c7fab991daa42ee0755",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

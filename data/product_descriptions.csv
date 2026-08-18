@@ -1,0 +1,53 @@
+product_description_id,product_id,name,category,sale_frequency_weight,effective_date,expiration_date,is_current
+PD-000001,SNK-001,Artisan Chocolate Bar,Snacks & Treats,0.746,2015-03-07,,True
+PD-000002,SNK-002,Trail Mix Pouch,Snacks & Treats,0.682,2015-03-07,,True
+PD-000003,SNK-003,Honey Roasted Almonds,Snacks & Treats,0.747,2015-03-07,,True
+PD-000004,SNK-004,Sea Salt Caramels,Snacks & Treats,0.759,2015-03-07,,True
+PD-000005,SNK-005,Dried Mango Slices,Snacks & Treats,0.646,2015-03-07,,True
+PD-000006,SNK-006,Granola Bites,Snacks & Treats,0.741,2015-03-07,,True
+PD-000007,SNK-007,Dark Chocolate Pretzels,Snacks & Treats,0.634,2015-03-07,,True
+PD-000008,PNT-001,Organic Olive Oil,Pantry Basics,0.663,2015-03-07,,True
+PD-000009,PNT-002,Wildflower Honey,Pantry Basics,0.653,2015-03-07,,True
+PD-000010,PNT-003,Artisan Pasta,Pantry Basics,0.743,2015-03-07,,True
+PD-000011,PNT-004,Spice Blend Set,Pantry Basics,0.696,2015-03-07,,True
+PD-000012,PNT-005,Maple Syrup,Pantry Basics,0.696,2015-03-07,,True
+PD-000013,PNT-006,Balsamic Vinegar,Pantry Basics,0.724,2015-03-07,,True
+PD-000014,PNT-007,Herbal Tea Sampler,Pantry Basics,0.74,2015-03-07,,True
+PD-000015,COF-001,House Blend Whole Bean,Local Coffee,1.0,2015-03-07,,True
+PD-000016,COF-002,Single Origin Ethiopian,Local Coffee,0.991,2015-03-07,,True
+PD-000017,COF-003,Cold Brew Concentrate,Local Coffee,0.921,2015-03-07,,True
+PD-000018,COF-004,Espresso Roast,Local Coffee,0.978,2015-03-07,,True
+PD-000019,COF-005,Decaf Blend,Local Coffee,0.956,2015-03-07,,True
+PD-000020,COF-006,Seasonal Roast,Local Coffee,0.878,2015-03-07,,True
+PD-000021,PRC-001,Lavender Lip Balm,Personal Care,0.539,2015-03-07,,True
+PD-000022,PRC-002,Shea Butter Hand Cream,Personal Care,0.531,2015-03-07,,True
+PD-000023,PRC-003,Rose Body Lotion,Personal Care,0.54,2015-03-07,,True
+PD-000024,PRC-004,Beeswax Candle,Personal Care,0.52,2015-03-07,,True
+PD-000025,PRC-005,Eucalyptus Bath Salts,Personal Care,0.557,2015-03-07,,True
+PD-000026,PRC-006,Coconut Oil Moisturizer,Personal Care,0.578,2015-03-07,,True
+PD-000027,PRC-007,Herbal Face Mist,Personal Care,0.572,2015-03-07,,True
+PD-000028,STN-001,Greeting Card Set,Stationery,0.553,2015-03-07,,True
+PD-000029,STN-002,Kraft Notebooks (3-pack),Stationery,0.628,2015-03-07,,True
+PD-000030,STN-003,Washi Tape Collection,Stationery,0.577,2015-03-07,,True
+PD-000031,STN-004,Fountain Pen Ink,Stationery,0.505,2015-03-07,,True
+PD-000032,STN-005,Postcards (10-pack),Stationery,0.608,2015-03-07,,True
+PD-000033,STN-006,Calligraphy Pen Set,Stationery,0.591,2015-03-07,,True
+PD-000034,JRN-001,Leather Bound Journal,Journals & Planners,0.561,2015-03-07,,True
+PD-000035,JRN-002,Weekly Planner,Journals & Planners,0.587,2015-03-07,,True
+PD-000036,JRN-003,Gratitude Journal,Journals & Planners,0.559,2015-03-07,,True
+PD-000037,JRN-004,Dot Grid Notebook,Journals & Planners,0.627,2015-03-07,,True
+PD-000038,JRN-005,Daily Planner,Journals & Planners,0.536,2015-03-07,,True
+PD-000039,JRN-006,Travel Journal,Journals & Planners,0.617,2015-03-07,,True
+PD-000040,DCR-001,Scented Soy Candle,Decor & Gifts,0.535,2015-03-07,,True
+PD-000041,DCR-002,Ceramic Vase,Decor & Gifts,0.576,2015-03-07,,True
+PD-000042,DCR-003,Woven Throw Blanket,Decor & Gifts,0.533,2015-03-07,,True
+PD-000043,DCR-004,Framed Art Print,Decor & Gifts,0.522,2015-03-07,,True
+PD-000044,DCR-005,Decorative Tray,Decor & Gifts,0.504,2015-03-07,,True
+PD-000045,DCR-006,Linen Tea Towel Set,Decor & Gifts,0.621,2015-03-07,,True
+PD-000046,DCR-007,Macrame Plant Hanger,Decor & Gifts,0.593,2015-03-07,,True
+PD-000047,SEA-001,Holiday Gift Bundle,Seasonal Finds,0.66,2015-03-07,,True
+PD-000048,SEA-002,Seasonal Candle Collection,Seasonal Finds,0.711,2015-03-07,,True
+PD-000049,SEA-003,Curated Gift Box,Seasonal Finds,0.775,2015-03-07,,True
+PD-000050,SEA-004,Seasonal Wreath,Seasonal Finds,0.72,2015-03-07,,True
+PD-000051,SEA-005,Limited Edition Print,Seasonal Finds,0.687,2015-03-07,,True
+PD-000052,SEA-006,Festive Table Runner,Seasonal Finds,0.75,2015-03-07,,True

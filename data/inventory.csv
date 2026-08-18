@@ -1,0 +1,53 @@
+product_id,name,category,current_retail_price,previous_retail_price,current_wholesale_price,previous_wholesale_price,retail_price_updated,wholesale_price_updated,current_quantity,reorder_point,supplier,last_restocked,is_active
+SNK-001,Artisan Chocolate Bar,Snacks & Treats,4.5,3.25,2.25,3.5,2025-03-15,2025-01-10,23,6,Handcraft Collective,2026-05-21,True
+SNK-002,Trail Mix Pouch,Snacks & Treats,3.75,2.5,1.8,3.0,2025-04-01,2025-02-20,57,16,Green Path Trading,2026-05-13,True
+SNK-003,Honey Roasted Almonds,Snacks & Treats,4.25,2.75,2.0,3.25,2025-05-10,2025-03-01,94,10,Sunrise Distributors,2026-04-30,True
+SNK-004,Sea Salt Caramels,Snacks & Treats,5.0,3.5,2.4,3.75,2025-02-28,2025-01-15,36,8,Local Roots Supply,2026-05-26,True
+SNK-005,Dried Mango Slices,Snacks & Treats,3.5,2.25,1.65,2.8,2025-06-01,2025-04-15,59,15,Heritage Goods Supply,2026-04-27,True
+SNK-006,Granola Bites,Snacks & Treats,2.75,1.5,1.3,2.5,2025-03-20,2025-02-01,60,21,Evergreen Imports,2026-05-23,True
+SNK-007,Dark Chocolate Pretzels,Snacks & Treats,4.0,2.75,1.9,3.1,2025-04-15,2025-03-10,42,9,Local Roots Supply,2026-06-03,True
+PNT-001,Organic Olive Oil,Pantry Basics,8.5,6.0,4.25,5.5,2025-04-01,2025-02-15,102,10,Mountain Valley Co-op,2026-06-20,True
+PNT-002,Wildflower Honey,Pantry Basics,7.25,4.75,3.5,4.8,2025-03-10,2025-01-20,90,15,Sunrise Distributors,2026-05-28,True
+PNT-003,Artisan Pasta,Pantry Basics,6.0,3.75,2.8,4.25,2025-05-20,2025-03-15,116,20,Sunrise Distributors,2026-06-15,True
+PNT-004,Spice Blend Set,Pantry Basics,8.75,6.25,4.1,5.75,2025-02-01,2025-01-05,101,13,Evergreen Imports,2026-05-29,True
+PNT-005,Maple Syrup,Pantry Basics,9.0,6.5,4.5,6.0,2025-04-15,2025-02-28,63,10,Green Path Trading,2026-05-11,True
+PNT-006,Balsamic Vinegar,Pantry Basics,7.5,5.25,3.6,5.1,2025-06-01,2025-04-10,84,7,Heritage Goods Supply,2026-05-23,True
+PNT-007,Herbal Tea Sampler,Pantry Basics,6.5,4.0,3.1,4.5,2025-03-25,2025-02-10,24,8,Evergreen Imports,2026-05-07,True
+COF-001,House Blend Whole Bean,Local Coffee,13.5,8.5,6.75,10.0,2025-05-01,2025-03-01,23,7,Green Path Trading,2026-06-18,False
+COF-002,Single Origin Ethiopian,Local Coffee,14.0,9.0,7.0,11.5,2025-04-10,2025-02-15,23,24,Heritage Goods Supply,2026-05-27,True
+COF-003,Cold Brew Concentrate,Local Coffee,12.0,7.25,5.8,9.5,2025-06-01,2025-04-01,100,11,Coastal Artisans LLC,2026-05-16,True
+COF-004,Espresso Roast,Local Coffee,13.0,8.0,6.5,10.25,2025-03-15,2025-01-20,56,13,Sunrise Distributors,2026-05-24,True
+COF-005,Decaf Blend,Local Coffee,12.5,7.5,6.0,9.75,2025-05-15,2025-03-20,37,12,Handcraft Collective,2026-05-31,True
+COF-006,Seasonal Roast,Local Coffee,11.5,6.75,5.5,8.8,2025-02-20,2025-01-10,43,22,Green Path Trading,2026-06-09,True
+PRC-001,Lavender Lip Balm,Personal Care,4.5,2.75,2.1,3.25,2025-04-01,2025-02-15,108,5,Evergreen Imports,2026-04-30,True
+PRC-002,Shea Butter Hand Cream,Personal Care,9.75,6.5,4.6,6.0,2025-03-10,2025-01-25,15,22,Coastal Artisans LLC,2026-06-09,True
+PRC-003,Rose Body Lotion,Personal Care,12.0,8.5,5.8,7.5,2025-05-20,2025-03-15,27,14,Coastal Artisans LLC,2026-06-01,True
+PRC-004,Beeswax Candle,Personal Care,14.0,9.75,6.7,8.25,2025-02-28,2025-01-10,103,11,Green Path Trading,2026-06-04,True
+PRC-005,Eucalyptus Bath Salts,Personal Care,8.5,5.5,4.0,5.5,2025-06-01,2025-04-01,20,20,Heritage Goods Supply,2026-05-08,True
+PRC-006,Coconut Oil Moisturizer,Personal Care,11.0,7.25,5.2,6.75,2025-04-15,2025-02-20,64,21,Handcraft Collective,2026-06-03,True
+PRC-007,Herbal Face Mist,Personal Care,13.5,9.0,6.4,7.8,2025-03-25,2025-02-01,6,5,Evergreen Imports,2026-05-08,True
+STN-001,Greeting Card Set,Stationery,7.5,7.5,3.5,4.75,2024-09-01,2025-01-15,52,16,Heritage Goods Supply,2026-05-02,True
+STN-002,Kraft Notebooks (3-pack),Stationery,8.0,8.0,3.8,5.0,2024-09-01,2025-02-01,73,9,Handcraft Collective,2026-05-12,True
+STN-003,Washi Tape Collection,Stationery,6.5,6.5,3.0,4.25,2024-09-01,2025-03-10,36,13,Mountain Valley Co-op,2026-04-25,True
+STN-004,Fountain Pen Ink,Stationery,5.5,5.5,2.6,3.8,2024-09-01,2025-01-20,109,7,Green Path Trading,2026-05-15,False
+STN-005,Postcards (10-pack),Stationery,9.0,9.0,4.2,5.5,2024-09-01,2025-02-15,23,20,Heritage Goods Supply,2026-06-19,False
+STN-006,Calligraphy Pen Set,Stationery,8.5,8.5,4.0,5.25,2024-09-01,2025-03-01,84,7,Heritage Goods Supply,2026-06-11,False
+JRN-001,Leather Bound Journal,Journals & Planners,22.0,20.0,10.5,12.0,2025-04-01,2025-02-15,24,5,Coastal Artisans LLC,2026-05-07,True
+JRN-002,Weekly Planner,Journals & Planners,18.5,16.5,8.8,10.25,2025-03-15,2025-01-20,28,24,Local Roots Supply,2026-06-05,True
+JRN-003,Gratitude Journal,Journals & Planners,15.0,13.0,7.1,8.5,2025-05-10,2025-03-01,79,21,Local Roots Supply,2026-06-10,True
+JRN-004,Dot Grid Notebook,Journals & Planners,14.0,12.0,6.6,8.0,2025-02-20,2025-01-05,76,8,Mountain Valley Co-op,2026-04-28,True
+JRN-005,Daily Planner,Journals & Planners,20.0,18.0,9.5,11.0,2025-06-01,2025-04-10,42,12,Sunrise Distributors,2026-05-31,True
+JRN-006,Travel Journal,Journals & Planners,16.5,14.5,7.8,9.25,2025-04-20,2025-02-28,88,7,Handcraft Collective,2026-06-15,True
+DCR-001,Scented Soy Candle,Decor & Gifts,18.0,14.5,8.5,12.0,2025-05-01,2025-03-01,116,7,Mountain Valley Co-op,2026-04-25,True
+DCR-002,Ceramic Vase,Decor & Gifts,28.0,24.0,13.2,17.5,2025-03-20,2025-01-15,29,22,Sunrise Distributors,2026-05-16,True
+DCR-003,Woven Throw Blanket,Decor & Gifts,35.0,30.0,16.5,20.75,2025-04-10,2025-02-20,114,22,Handcraft Collective,2026-05-25,True
+DCR-004,Framed Art Print,Decor & Gifts,25.0,21.5,11.8,15.0,2025-06-01,2025-04-01,70,7,Coastal Artisans LLC,2026-06-01,True
+DCR-005,Decorative Tray,Decor & Gifts,22.0,18.0,10.4,14.25,2025-02-15,2025-01-05,84,13,Green Path Trading,2026-05-11,True
+DCR-006,Linen Tea Towel Set,Decor & Gifts,15.0,12.5,7.1,10.5,2025-05-15,2025-03-10,104,5,Mountain Valley Co-op,2026-05-23,True
+DCR-007,Macrame Plant Hanger,Decor & Gifts,30.0,26.0,14.2,18.5,2025-03-30,2025-02-01,72,5,Evergreen Imports,2026-06-14,True
+SEA-001,Holiday Gift Bundle,Seasonal Finds,45.0,35.0,21.5,29.0,2025-04-01,2025-02-01,18,20,Handcraft Collective,2026-06-06,True
+SEA-002,Seasonal Candle Collection,Seasonal Finds,38.0,30.0,18.0,25.5,2025-05-10,2025-03-15,24,12,Heritage Goods Supply,2026-05-28,True
+SEA-003,Curated Gift Box,Seasonal Finds,50.0,40.0,24.0,32.0,2025-03-01,2025-01-10,11,7,Handcraft Collective,2026-05-13,True
+SEA-004,Seasonal Wreath,Seasonal Finds,35.0,28.0,16.8,23.5,2025-06-01,2025-04-01,21,5,Local Roots Supply,2026-04-26,True
+SEA-005,Limited Edition Print,Seasonal Finds,28.0,22.0,13.5,19.75,2025-04-15,2025-02-20,52,16,Sunrise Distributors,2026-05-07,True
+SEA-006,Festive Table Runner,Seasonal Finds,22.0,18.0,10.5,16.0,2025-05-20,2025-03-25,63,23,Mountain Valley Co-op,2026-06-21,True

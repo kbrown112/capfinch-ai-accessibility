@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "marimo-notebook": {
+      "source": "marimo-team/skills",
+      "sourceType": "github",
+      "skillPath": "skills/marimo-notebook/SKILL.md",
+      "computedHash": "9d37f3be3d594820793bbbfc51aa72dcd63632b0ea9d931665c0622637559190"
+    }
+  }
+}

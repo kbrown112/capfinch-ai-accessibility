@@ -1,0 +1,61 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.23.4",
+    "script_metadata_hash": "cd3e0353a8ada2d2c20a35bef571330d"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "7985e20a407c096c5433affa657310b0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "a6e29945763ad3668b27f2ac54d9b552",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"export-retail-data-to-csv\">Export Retail Data to CSV</h1>\n<span class=\"paragraph\">This notebook runs the data generation notebook (<code>retail_data_model.py</code>) as a script\nand exports all generated DataFrames to CSV files in the <code>./data</code> directory.</span>\n<span class=\"paragraph\">Use the sliders below to control how much data is generated.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "650cc76002b62bc669a09683fd2c62a3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='vblA-0' random-id='ad98ddf4-6b04-743b-297d-302914734ba9'><marimo-slider data-initial-value='200' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Number of Customers&lt;/span&gt;&lt;/span&gt;&quot;' data-start='50' data-stop='1000' data-step='50' data-steps='[]' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='false' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='vblA-1' random-id='88ab840b-651b-307f-d6f8-19f619d29db4'><marimo-slider data-initial-value='3000' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Number of Transactions&lt;/span&gt;&lt;/span&gt;&quot;' data-start='500' data-stop='10000' data-step='500' data-steps='[]' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='false' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='vblA-2' random-id='4a256fbf-d947-4226-4995-691cdeb815ee'><marimo-text data-initial-value='&quot;./data&quot;' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Output directory&lt;/span&gt;&lt;/span&gt;&quot;' data-placeholder='&quot;&quot;' data-kind='&quot;text&quot;' data-full-width='false' data-disabled='false' data-debounce='true'></marimo-text></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "ef5f64c1c1c71ae7d2be07d6eb04f29c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Export complete!</strong> Generated 750 customers and 10000 transactions.</span>\n<span class=\"paragraph\">Files written to <code>./data/</code>:</span>\n<table>\n<thead>\n<tr>\n<th>File</th>\n<th>Size</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>campaigns.csv</td>\n<td>23.2 KB</td>\n</tr>\n<tr>\n<td>customers.csv</td>\n<td>71.1 KB</td>\n</tr>\n<tr>\n<td>inventory.csv</td>\n<td>6.6 KB</td>\n</tr>\n<tr>\n<td>legacy_transactions.csv</td>\n<td>551.7 KB</td>\n</tr>\n<tr>\n<td>product_descriptions.csv</td>\n<td>3.9 KB</td>\n</tr>\n<tr>\n<td>product_prices.csv</td>\n<td>10.8 KB</td>\n</tr>\n<tr>\n<td>transaction_details.csv</td>\n<td>630.0 KB</td>\n</tr>\n<tr>\n<td>transaction_headers.csv</td>\n<td>569.9 KB</td>\n</tr>\n</tbody>\n</table></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
